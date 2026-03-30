@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вечный солдат Рима — Промо-сайт</title>
+  <meta
+    name="description"
+    content="Ultra-premium Netflix/HBO-style промо-сайт комикса о римском солдате, пережившем контакт с чужеродной силой."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cinzel:wght@600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <p class="preloader-kicker">Презентация Оригинальной гравической новеллы</p>
+      <div class="preloader-logo">Вечный солдат Рима</div>
+      <div class="preloader-bar">
+        <span class="preloader-progress"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-progress">
+    <span id="pageProgressBar"></span>
+  </div>
+
+  <div class="screen-noise"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-mark">SPQR</span>
+        <span class="brand-text">Вечный солдат Рима</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about">О проекте</a>
+        <a href="#chapters">Главы</a>
+        <a href="#story">История</a>
+        <a href="#frames">Кадры</a>
+        <a href="#world">Мир</a>
+        <a href="#cta">Контакты</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div id="top" class="scroll-anchor" aria-hidden="true"></div>
+    <section class="hero">
+      <div class="hero-media">
+        <video
+          class="hero-video"
+          id="heroVideo"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="video/hero-poster.jpg"
+        >
+          <source src="video/hero.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-fallback"></div>
+      </div>
+
+      <div class="hero-overlay"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-beam"></div>
+
+      <div class="container hero-content">
+        <div class="hero-main reveal">
+          <p class="hero-kicker">Оригинальная графическая новелла/ Презентация</p>
+          <h1 class="title-treatment">Вечный солдат Рима</h1>
+
+          <div class="hero-meta-line">
+            <span>Исторический Sci-Fi</span>
+            <span>Триллер</span>
+            <span>Тёмный эпос</span>
+            <span>16+</span>
+          </div>
+
+          <p class="hero-description">
+            Римский разведчик отправляется к границе известного мира и сталкивается
+            с чужеродным кораблём. После ослепляющего луча и неизвестной операции
+            он возвращается уже не человеком в прежнем смысле: тело восстанавливается,
+            а Империя хочет превратить его в оружие.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="openTrailer">
+              <span class="btn-icon">▶</span>
+              Смотреть трейлер
+            </button>
+            <a href="#frames" class="btn btn-ghost">Смотреть кадры</a>
+          </div>
+
+          <div class="hero-badges">
+            <div class="hero-badge">
+              <small>СТАТУС</small>
+              <strong>АНОМАЛИЯ ОБНАРУЖЕНА</strong>
+            </div>
+            <div class="hero-badge">
+              <small>ПРОИСХОЖДЕНИЕ</small>
+              <strong>РИМСКАЯ ГРАНИЦА</strong>
+            </div>
+            <div class="hero-badge">
+              <small>УГРОЗА</small>
+              <strong>НЕИЗВЕСТНОЕ</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-side reveal delay-1">
+          <div class="hero-poster-card float-card">
+            <div class="hero-poster-glow"></div>
+            <img src="images/cover.jpg" alt="Обложка комикса Вечный солдат Рима" />
+            <div class="hero-poster-info">
+              <span>Ограниченное превью</span>
+              <strong>Рим встречает нечто за пределами человека</strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="hero-bottom-shadow"></div>
+    </section>
+
+    <section class="section pitch" id="about">
+      <div class="container">
+        <div class="pitch-grid">
+          <div class="pitch-left reveal">
+            <p class="section-label">О проекте</p>
+            <h2>Презентация истории о необъяснимом, Империи и вторжении извне</h2>
+          </div>
+
+          <div class="pitch-right reveal delay-1">
+            <p>
+              <strong>«Вечный солдат Рима»</strong> — мрачный авторский комикс, в котором
+              военный реализм поздней античности соединяется с холодной логикой чужеродной
+              технологии.
+            </p>
+            <p>
+              Это история не просто о контакте, а о последствиях: тело героя изменено,
+              а Рим видит в нём шанс обрести преимущество,
+              которого ещё не было ни у одного легиона.
+            </p>
+            <p>
+              Визуально проект строится на контрасте земли, бронзы, пыли и крови
+              с нечеловеческим светом, хирургической стерильностью и ощущением наблюдения.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trailer-feature">
+      <div class="container">
+        <div class="trailer-panel reveal">
+          <div class="trailer-copy">
+            <p class="section-label">Трейлер</p>
+            <h2>Не чудо. Не благословение. Перепрошивка человека.</h2>
+            <p>
+              Концепт-подход, который можно развивать как комикс, лимитированная серия или
+              большой мультимедийный IP.
+            </p>
+            <button class="btn btn-primary" data-trailer-open="true">
+              <span class="btn-icon">▶</span>
+              Запустить трейлер
+            </button>
+          </div>
+
+          <div class="trailer-preview">
+            <img src="images/trailer-poster.jpg" alt="Постер трейлера комикса" />
+            <button class="trailer-preview-play" data-trailer-open="true" aria-label="Смотреть трейлер">
+              <span class="play-icon">
+                 ▶
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section chapters" id="chapters">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="section-label">Главы</p>
+          <h2>Структура истории</h2>
+        </div>
+
+        <div class="chapter-tabs">
+          <button class="chapter-tab active" data-tab="tab-1">Глава I</button>
+          <button class="chapter-tab" data-tab="tab-2">Глава II</button>
+          <button class="chapter-tab" data-tab="tab-3">Глава III</button>
+        </div>
+
+        <div class="chapter-panels">
+          <article class="chapter-panel active reveal" id="tab-1">
+            <div class="chapter-panel-image">
+              <img src="images/page-1.jpg" alt="Разведка на границе Империи" />
+            </div>
+            <div class="chapter-panel-copy">
+              <span class="chapter-number">01</span>
+              <h3>Граница</h3>
+              <p>
+                Разведчик отправляется обследовать неизвестную местность на рубеже
+                Империи. Всё начинается как стандартная военная задача.
+              </p>
+            </div>
+          </article>
+
+          <article class="chapter-panel" id="tab-2">
+            <div class="chapter-panel-image">
+              <img src="images/page-4.jpg" alt="Операция над героем" />
+            </div>
+            <div class="chapter-panel-copy">
+              <span class="chapter-number">02</span>
+              <h3>Вмешательство</h3>
+              <p>
+                Контакт с кораблём заканчивается потерей сознания. Герой становится
+                объектом операции, смысл которой пока недоступен.
+              </p>
+            </div>
+          </article>
+
+          <article class="chapter-panel" id="tab-3">
+            <div class="chapter-panel-image">
+              <img src="images/page-8.jpg" alt="Пробуждение силы героя" />
+            </div>
+            <div class="chapter-panel-copy">
+              <span class="chapter-number">03</span>
+              <h3>Оружие</h3>
+              <p>
+                Вернувшись к людям, он обнаруживает что стал другим, нечеловеческую силу
+                и внимание Империи, которая хочет использовать его природу.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="section-label">История</p>
+          <h2>Падение героя в новую биологию</h2>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card reveal">
+            <span class="story-index">01</span>
+            <h3>Разведка</h3>
+            <p>Приказ, маршрут, граница и пустынная местность вдали от легионов.</p>
+          </article>
+
+          <article class="story-card reveal delay-1">
+            <span class="story-index">02</span>
+            <h3>Корабль</h3>
+            <p>Над ним зависает объект, который не должен существовать в его эпохе.</p>
+          </article>
+
+          <article class="story-card reveal delay-2">
+            <span class="story-index">03</span>
+            <h3>Луч</h3>
+            <p>Ослепление, падение и переход в состояние полной потери контроля.</p>
+          </article>
+
+          <article class="story-card reveal">
+            <span class="story-index">04</span>
+            <h3>Операция</h3>
+            <p>Тело становится пространством для неизвестного вмешательства.</p>
+          </article>
+
+          <article class="story-card reveal delay-1">
+            <span class="story-index">05</span>
+            <h3>Возвращение</h3>
+            <p>Он приходит в себя, но человеческая природа уже нарушена.</p>
+          </article>
+
+          <article class="story-card reveal delay-2">
+            <span class="story-index">06</span>
+            <h3>Империя</h3>
+            <p>Рим делает выбор: присвоить, контролировать и направить новую силу.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section frames" id="frames">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">Основные кадры</p>
+          <h2>Лента кадров</h2>
+        </div>
+
+        <div class="frames-carousel-wrap reveal delay-1">
+          <button class="carousel-arrow left" id="framesPrev" aria-label="Назад">‹</button>
+
+          <div class="frames-carousel" id="framesCarousel">
+            <article class="frame-card">
+              <img src="images/page-1.jpg" alt="Разведка на границе Империи" />
+              <div class="frame-card-info">
+                <span>Кадр 01</span>
+                <strong>Край известного мира</strong>
+              </div>
+            </article>
+
+            <article class="frame-card">
+              <img src="images/page-2.jpg" alt="Солдат замечает корабль в небе" />
+              <div class="frame-card-info">
+                <span>Кадр 02</span>
+                <strong>Первый контакт</strong>
+              </div>
+            </article>
+
+            <article class="frame-card">
+              <img src="images/page-3.jpg" alt="Луч чужеродного корабля" />
+              <div class="frame-card-info">
+                <span>Кадр 03</span>
+                <strong>Ослепление</strong>
+              </div>
+            </article>
+
+            <article class="frame-card">
+              <img src="images/page-4.jpg" alt="Операция над телом героя" />
+              <div class="frame-card-info">
+                <span>Кадр 04</span>
+                <strong>Чужая хирургия</strong>
+              </div>
+            </article>
+
+            <article class="frame-card">
+              <img src="images/page-5.jpg" alt="Герой приходит в себя" />
+              <div class="frame-card-info">
+                <span>Кадр 05</span>
+                <strong>Возвращение</strong>
+              </div>
+            </article>
+
+            <article class="frame-card">
+              <img src="images/page-6.jpg" alt="Осознание трансформации" />
+              <div class="frame-card-info">
+                <span>Кадр 06</span>
+                <strong>Нарушенная плоть</strong>
+              </div>
+            </article>
+
+            <article class="frame-card">
+              <img src="images/page-7.jpg" alt="Сцена с волком" />
+              <div class="frame-card-info">
+                <span>Кадр 07</span>
+                <strong>Инстинкт</strong>
+              </div>
+            </article>
+
+            <article class="frame-card">
+              <img src="images/page-8.jpg" alt="Сцена пробуждения силы" />
+              <div class="frame-card-info">
+                <span>Кадр 08</span>
+                <strong>Оружие внутри</strong>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-arrow right" id="framesNext" aria-label="Вперёд">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section world" id="world">
+      <div class="container world-grid">
+        <div class="world-copy reveal">
+          <p class="section-label">Мир и Тематика</p>
+          <h2>Рим как машина порядка и страха</h2>
+          <p>
+            В этом мире Империя не терпит необъяснимого. Всё должно быть включено
+            в её систему: земля, люди, боги, оружие, символы.
+          </p>
+          <p>
+            Поэтому изменившийся солдат становится не только личной трагедией,
+            но и вопросом власти. Кто управляет тем, что невозможно убить?
+          </p>
+        </div>
+
+        <div class="world-stats reveal delay-1">
+          <div class="stat-card">
+            <small>ПРИКАЗ</small>
+            <strong>РИМСКАЯ ГРАНИЦА</strong>
+          </div>
+          <div class="stat-card">
+            <small>НАУЧНО-ФАНТАСТИЧЕСКИЙ ЭЛЕМЕНТ</small>
+            <strong>ЧУЖЕРОДНАЯ БИОТЕХНОЛОГИЯ</strong>
+          </div>
+          <div class="stat-card">
+            <small>ДУГА ХАРАКТЕРА</small>
+            <strong>ОТ СОЛДАТА К АНОМАЛИИ</strong>
+          </div>
+          <div class="stat-card">
+            <small>ОСНОВНАЯ ТЕМА</small>
+            <strong>АНОМАЛИЯ КАК ИНСТРУМЕНТ ВЛАСТИ</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quote-block">
+      <div class="container">
+        <blockquote class="big-quote reveal">
+          <p>
+            «Империя хочет назвать его своим. Но он уже принадлежит событию,
+            которое случилось за пределами человеческой истории».
+          </p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section cta-section" id="cta">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-copy">
+            <p class="section-label">Презентация готова</p>
+            <h2>Готово для питча, анонса, издательской презентации и промо-кампании</h2>
+            <p>
+              Этот сайт можно использовать как премиальный лендинг проекта,
+              стартовую страницу серии, визуальную презентацию IP или тизерную
+              площадку для выпуска.
+            </p>
+          </div>
+
+          <div class="cta-actions">
+            <a href="#top" class="btn btn-primary">Наверх</a>
+            <a href="#frames" class="btn btn-ghost">Смотреть кадры</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="trailer-modal" id="trailerModal" aria-hidden="true">
+    <div class="trailer-backdrop" id="trailerBackdrop"></div>
+    <div class="trailer-dialog">
+      <button class="trailer-close" id="closeTrailer" aria-label="Закрыть">
+        <span class="close-icon">×</span>
+      </button>
+      <video
+        class="trailer-video"
+        id="trailerVideo"
+        controls
+        playsinline
+        poster="images/trailer-poster.jpg"
+      >
+        <source src="video/trailer.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <img class="lightbox-image" id="lightboxImage" src="" alt="Увеличенное изображение" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
